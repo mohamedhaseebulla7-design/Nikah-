@@ -1,0 +1,106 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Hidayathulla and Saniya, wedding invitation</title>
+<meta name="claude:search" content="A wedding invitation for Hidayathulla and Saniya with green arched doors that open, a countdown to the Nikah, and Nikah and Valima details with calendar and map links.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f1;--ink:#3d3a2e;--gold:#a8832f;--rose:#a3174c;--green:#0f4a3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c241d;--ink:#eee6d0;--gold:#d9b865;--rose:#f29ab8}}
+:root[data-theme=dark]{--bg:#0c241d;--ink:#eee6d0;--gold:#d9b865;--rose:#f29ab8}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 1.2rem/1.55 'Cormorant Garamond',Georgia,serif;text-align:center}
+main{max-width:30rem;margin:auto;padding:1rem}
+section{margin:0 0 3rem}
+.arch{border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;border-radius:50% 50% 8px 8px/28% 28% 8px 8px;padding:4rem 1.2rem 2rem;margin-top:1rem}
+.ar{font:1.7rem/2 Amiri,serif;color:var(--gold)}
+h1,h2{font-family:'Great Vibes',cursive;font-weight:400;color:var(--rose);line-height:1.25;margin:.3rem 0}
+h1{font-size:2.8rem}h2{font-size:2.3rem}
+p{margin:.6rem 0}
+.count{display:flex;justify-content:center;gap:1.2rem}.count b{display:block;font-size:2.2rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.event{border-top:1px solid var(--gold);padding-top:1rem;margin-top:2rem}
+a.btn,button.btn{display:inline-block;margin:.3rem;padding:.55rem 1.1rem;border:1px solid var(--gold);border-radius:2rem;background:none;color:inherit;font:700 1rem 'Cormorant Garamond',serif;text-decoration:none;cursor:pointer}
+#doors{position:fixed;inset:0;z-index:9;border:0;padding:0;width:100%;background:none;cursor:pointer;perspective:1200px;color:#f3e3ae;font:700 1.3rem 'Cormorant Garamond',serif}
+#doors i{position:absolute;top:0;bottom:0;width:50%;background:radial-gradient(circle,transparent 30%,#d9b86533 31%,transparent 33%) 0 0/36px 36px,#0f4a3a;border:1px solid #d9b865;box-sizing:border-box;transition:transform 1.4s ease-in-out}
+#doors i:first-child{left:0;transform-origin:left}#doors i:nth-child(2){right:0;transform-origin:right}
+#doors span{position:absolute;left:12%;right:12%;top:32%;padding:2.5rem 1rem;background:#0f4a3a;border:2px solid #d9b865;border-radius:50% 50% 8px 8px/35% 35% 8px 8px;transition:opacity .4s}
+#doors span em{display:block;font:2.4rem 'Great Vibes',cursive}
+#doors.open{pointer-events:none;visibility:hidden;transition:visibility 0s 1.4s}
+#doors.open i:first-child{transform:rotateY(-105deg)}#doors.open i:nth-child(2){transform:rotateY(105deg)}#doors.open span{opacity:0}
+.arch{background:linear-gradient(#a8832f22,transparent 40%);box-shadow:0 12px 40px #00000022}
+.lamps{display:flex;justify-content:space-around;height:6.5rem}
+.lamps i{width:1px;height:var(--h);background:var(--gold);position:relative;transform-origin:top;animation:sway 4s ease-in-out infinite alternate}
+.lamps i::after{content:'';position:absolute;top:100%;left:-11px;width:23px;height:34px;background:radial-gradient(#ffe9a8,#c9962f);clip-path:polygon(50% 0,100% 28%,80% 100%,20% 100%,0 28%);box-shadow:0 0 18px #ffd66b}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.date{background:#0f4a3a;color:#f3e3ae;border:4px double #d9b865;border-radius:8rem 8rem 8px 8px;padding:3rem 1rem 1.5rem}
+.date strong{display:block;font-size:6rem;line-height:1.1}
+.count div{border:1px solid var(--gold);border-radius:2rem 2rem 6px 6px;width:4.2rem;padding:.6rem 0 .3rem;font-size:1rem}
+.count{gap:.5rem!important}
+.event{border:1px solid var(--gold)!important;border-radius:6rem 6rem 8px 8px;padding:2rem 1rem 1rem!important;background:#a8832f14}
+.petal{position:fixed;top:-20px;width:10px;height:14px;border-radius:80% 0 80% 0;background:#d9577f;opacity:.7;pointer-events:none;z-index:5;animation:fall linear infinite}
+a.btn[href*=maps]{display:block;background:#c2255c;border-color:#c2255c;color:#fff;font-size:1.15rem;animation:pulse 1.6s infinite}
+a.btn[href*=maps]::before{content:'📍 '}
+a.btn[href*=maps]::after{content:' (tap here)'}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #c2255c99}100%{box-shadow:0 0 0 12px #c2255c00}}
+@media(prefers-reduced-motion:reduce){a.btn{animation:none!important}}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){#doors,#doors *{transition:none!important}.lamps i{animation:none}.petal{display:none}}
+:root{--bg:#3b0a1e!important;--ink:#f8efe2!important;--gold:#d9bd7e!important;--rose:#f1d9a0!important;color-scheme:dark}
+#doors i{background:radial-gradient(circle,transparent 30%,#d9bd7e44 31%,transparent 33%) 0 0/36px 36px,#3b0a1e;border-color:#d9bd7e}
+#doors span,.date{background:#53102c;border-color:#d9bd7e}
+.arch{border-width:3px;outline-offset:8px}
+a.btn[href*=maps]{background:linear-gradient(135deg,#f3dc95,#b98d32);border-color:#f3dc95;color:#3b0a1e;animation:none;box-shadow:0 4px 14px #00000066}
+.petal{background:#d9bd7e}
+</style>
+<button id="doors" onclick="this.classList.add('open')"><i></i><i></i><span>☪<em>Nikah Mubarak</em>Tap to open</span></button>
+<main>
+<div class="lamps" aria-hidden="true"><i style="--h:2.5rem"></i><i style="--h:4rem"></i><i style="--h:1.5rem"></i><i style="--h:4rem"></i><i style="--h:2.5rem"></i></div>
+<section class="arch">
+<div class="ar" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+<p>In the Name of Allah, the Most Beneficent &amp; Merciful</p>
+<p><b>Mrs. &amp; Mr. Mohammed Shafiulla</b><br>S/o Late Patel Abdul Ghani Sab<br>Kurubarahalli, Chitradurga Tq. &amp; Dist.</p>
+<p>solicit your gracious presence with family to bless the couple on the occasion of the wedding ceremony of our third son</p>
+<h1>Mohammed Hidayathulla</h1>
+<p>with</p>
+<h1>Saniya Banu</h1>
+<p>D/o Mohammed Sanaulla<br>Bilal Masjid Circle, Kerebilchi</p>
+</section>
+<section>
+<div class="ar" lang="ar" dir="rtl">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+<p>“And He placed between you affection and mercy.”<br>Quran 30:21</p>
+</section>
+<section class="date">
+Save the date<strong>17</strong>Sunday, January 2027
+</section>
+<section>
+<h2 id="ct">Counting down to the Nikah</h2>
+<div class="count" id="count"></div>
+</section>
+<section>
+<h2>Insha Allah</h2>
+<div class="event">
+<h2>Mehfil-e-Nikah</h2>
+<p><b>Sunday, 17 January 2027, 12:30 pm</b><br>Raziya Shadi Mahal<br>Kerebilchi, Channagiri Tq.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Raziya+Shadi+Mahal+Kerebilchi+Channagiri">Get directions</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikah:+Hidayathulla+and+Saniya&dates=20270117T070000Z/20270117T090000Z&location=Raziya+Shadi+Mahal,+Kerebilchi">Add to calendar</a>
+</div>
+<div class="event">
+<h2>Dawat-e-Valima</h2>
+<p><b>Monday, 18 January 2027, 7:30 pm</b><br>Groom’s residence<br>Kurubarahalli, Chitradurga Tq. &amp; Dist.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kurubarahalli+Chitradurga">Get directions to the village</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Valima:+Hidayathulla+and+Saniya&dates=20270118T140000Z/20270118T170000Z&location=Kurubarahalli,+Chitradurga">Add to calendar</a>
+</div>
+</section>
+<section>
+<p>We cordially invite you to grace the occasion with your valuable presence.</p>
+<h2>With best compliments from</h2>
+<p>Patel Mohammed Shafiulla &amp; Brothers<br>Relatives &amp; Friends</p>
+</section>
+</main>
+<script>
+const t=Date.parse('2027-01-17T12:30:00+05:30');
+function tick(){let s=Math.floor((t-Date.now())/1000);
+if(s<=0){document.getElementById('ct').textContent='Alhamdulillah, the day has arrived';document.getElementById('count').textContent='';return}
+document.getElementById('count').innerHTML=[['days',86400],['hours',3600],['minutes',60],['seconds',1]].map(([n,u])=>{const v=Math.floor(s/u);s%=u;return`<div><b>${v}</b>${n}</div>`}).join('')}
+tick();setInterval(tick,1000);
+for(let i=0;i<16;i++){const p=document.createElement('i');p.className='petal';p.style.cssText=`left:${Math.random()*100}vw;animation-duration:${7+Math.random()*8}s;animation-delay:${-Math.random()*12}s`;document.body.append(p)}
+</script>
